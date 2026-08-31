@@ -139,7 +139,7 @@ export function StoryBar({ stories, currentUserId, currentUserProfile }: StoryBa
             <div className="relative w-full max-w-md h-full md:h-[90vh] bg-zinc-900 md:rounded-xl overflow-hidden">
               {/* Top Progress Bars */}
               <div className="absolute top-4 left-2 right-2 flex gap-1 z-50">
-                {groupedStories[selectedStory.user_id].map((_, i) => (
+                {groupedStories[selectedStory.user_id].map((_: unknown, i: number) => (
                   <div key={i} className="flex-1 h-[2px] bg-white/20 rounded-full overflow-hidden">
                     <motion.div 
                       className="h-full bg-white"
